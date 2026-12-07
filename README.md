@@ -74,7 +74,7 @@ Note The current version uses pre-extracted dataset features. It does not direct
 📸 Project Screenshots
 
 1. Dashboard
-![PhishGuard Dashboard](screenshots/dashboard.png)
+![PhishGuard Dashboard](screenshots/Dashboard.png)
 
 2. Website Analysis
 ![PhishGuard Website Analysis](screenshots/website_analysis.png)
