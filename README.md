@@ -2,11 +2,11 @@
 
 
 
-A Machine Learning-based project that classifies website records as \*\*Phishing\*\* or \*\*Legitimate\*\* using a Random Forest Classifier.
+A Machine Learning-based project that classifies website records as Phishing or Legitimate using a Random Forest Classifier.
 
 
 
-\ 📌 Project Overview
+📌 Project Overview
 
 
 
@@ -18,7 +18,7 @@ PhishGuard is a cybersecurity-focused machine learning project built using Pytho
 
 
 
-\ 🚀 Features
+🚀 Features
 
 
 
@@ -36,7 +36,7 @@ PhishGuard is a cybersecurity-focused machine learning project built using Pytho
 
 
 
-\ 🛠️ Technologies Used
+🛠️ Technologies Used
 
 
 
@@ -58,7 +58,7 @@ PhishGuard is a cybersecurity-focused machine learning project built using Pytho
 
 
 
-\ 📊 Model Performance
+📊 Model Performance
 
 
 
@@ -76,29 +76,29 @@ PhishGuard is a cybersecurity-focused machine learning project built using Pytho
 
 
 
-\ 📸 Project Screenshots
+📸 Project Screenshots
 
 
 
-\ Dashboard
+Dashboard
 
 !\[Dashboard](screenshots/dashboard.png)
 
 
 
-\ Website Analysis
+Website Analysis
 
 !\[Website Analysis](screenshots/website\_analysis.png)
 
 
 
-\ Dataset Overview
+Dataset Overview
 
 !\[Dataset Overview](screenshots/dataset\_overview.png)
 
 
 
-\ ⚙️ Installation and Setup
+⚙️ Installation and Setup
 
 
 
@@ -149,8 +149,7 @@ streamlit run app.py
 ```
 
 
-
-\## 📁 Project Structure
+📁 Project Structure
 
 
 
@@ -176,7 +175,7 @@ PhishGuard/
 
 
 
-\ 🎯 Learning Outcomes
+🎯 Learning Outcomes
 
 
 
@@ -194,7 +193,7 @@ PhishGuard/
 
 
 
-\ 👨‍💻 Author
+👨‍💻 Author
 
 
 
