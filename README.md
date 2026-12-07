@@ -14,7 +14,7 @@ PhishGuard is a cybersecurity-focused machine learning project built using Pytho
 
 
 
-\*\*Note:\*\* The current version uses pre-extracted dataset features. It does not directly scan arbitrary live URLs.
+Note The current version uses pre-extracted dataset features. It does not directly scan arbitrary live URLs.
 
 
 
@@ -58,43 +58,30 @@ PhishGuard is a cybersecurity-focused machine learning project built using Pytho
 
 
 
-📊 Model Performance
 
-
+## 📊 Model Performance
 
 | Metric | Result |
-
-|---|---:|
-
-| Model | Random Forest |
-
-| Accuracy | 97.56% |
-
+|:---|---:|
+| Model | Random Forest Classifier |
+| Test Accuracy | **97.56%** |
 | Dataset Records | 11,055 |
-
 | Input Features | 30 |
+
 
 
 
 📸 Project Screenshots
 
+1. Dashboard
+![PhishGuard Dashboard](screenshots/dashboard.png)
 
+2. Website Analysis
+![PhishGuard Website Analysis](screenshots/website_analysis.png)
 
-Dashboard
+3. Dataset Overview
+![PhishGuard Dataset Overview](screenshots/dataset_overview.png)
 
-!\[Dashboard](screenshots/dashboard.png)
-
-
-
-Website Analysis
-
-!\[Website Analysis](screenshots/website\_analysis.png)
-
-
-
-Dataset Overview
-
-!\[Dataset Overview](screenshots/dataset\_overview.png)
 
 
 
