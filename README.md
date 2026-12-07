@@ -95,7 +95,7 @@ Note The current version uses pre-extracted dataset features. It does not direct
 
 ```bash
 
-git clone https://github.com/YOUR-USERNAME/PhishGuard.git
+git clone https://github.com/Amandeep-Singh2104/PhishGuard.git
 
 ```
 
